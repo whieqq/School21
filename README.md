@@ -21,6 +21,9 @@ Ubuntu Server · systemd · netplan · iproute2 · iptables · dhcpd · tcpdump 
 
 - [APP1_Bootcamp](Python_Bootcamp/APP1_Bootcamp/) — мои решения учебных задач на Python.
 
+## SQL-буткемп
+
+- [SQLB1 — Реляционная модель данных и основы SQL](SQL/SQLB1_Basics/) — десять упражнений по PostgreSQL: фильтрация, сортировка, вычисляемые поля и подзапросы.
 
 ---
 
