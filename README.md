@@ -27,6 +27,7 @@ Ubuntu Server · systemd · netplan · iproute2 · iptables · dhcpd · tcpdump 
 
 - [SQLB2 — Операции над множествами и соединения таблиц](SQL/SQLB2_Retrieving_data/) — 11 упражнений по PostgreSQL: `UNION`, `INTERSECT`, `EXCEPT ALL` и `JOIN`.
 
+- [SQLB3 — Соединения таблиц и CTE в PostgreSQL](SQL/SQLB3_Retrieving_data/) — 11 упражнений на `JOIN`, поиск пропусков в данных и анализ заказов.
 
 ---
 
