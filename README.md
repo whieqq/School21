@@ -33,6 +33,8 @@ Ubuntu Server · systemd · netplan · iproute2 · iptables · dhcpd · tcpdump 
 
 - [SQLB5: представления и материализованные представления в PostgreSQL](SQL/SQLB5_Snapshots/) - 9 упражнений на создание, использование, обновление и удаление представлений.
 
+- [SQLB6: задача коммивояжёра в PostgreSQL](SQL/SQLB6_Salesman_problem/) - 2 упражнения на поиск маршрутов минимальной и максимальной стоимости через `WITH RECURSIVE`.
+
 - [SQLB7: индексы и планы выполнения в PostgreSQL](SQL/SQLB7_Database_index/) - 7 упражнений на индексы B-tree и анализ запросов через `EXPLAIN ANALYZE`.
 
 - [SQLB8: персональные скидки в PostgreSQL](SQL/SQLB8_Integrating_features/) - 7 упражнений на расчёт скидок по заказам, ограничения целостности и автоматическую выдачу ID.
